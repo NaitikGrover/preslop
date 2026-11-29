@@ -1,0 +1,18 @@
+{
+  "name": "NaitikGrover",
+  "owner": {
+    "name": "NaitikGrover"
+  },
+  "metadata": {
+    "description": "Design-first website and UI engineering skill for building studio-grade interfaces from scratch without AI slop."
+  },
+  "plugins": [
+    {
+      "name": "preslop",
+      "source": "./",
+      "description": "Build websites, landing pages, and web apps from scratch with intentional creative direction, 4px spatial rhythm, tinted neutral ramps, editorial typography, and zero AI slop.",
+      "version": "1.0.0",
+      "license": "MIT"
+    }
+  ]
+}

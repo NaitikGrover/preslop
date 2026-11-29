@@ -1,0 +1,10 @@
+{
+  "name": "preslop",
+  "description": "Design-first website and UI engineering skill that builds interfaces from scratch with studio-grade typography, color, layout, and zero AI slop.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": {
+    "name": "NaitikGrover"
+  },
+  "repository": "https://github.com/NaitikGrover/preslop"
+}

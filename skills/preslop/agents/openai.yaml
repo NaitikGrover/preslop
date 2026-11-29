@@ -1,0 +1,4 @@
+interface:
+  display_name: "Preslop"
+  short_description: "Build websites and UI from scratch with studio-grade design and zero AI slop."
+  default_prompt: "Use $preslop to design and build a website from scratch that looks professionally crafted, not AI-generated."
