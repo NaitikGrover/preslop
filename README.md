@@ -10,24 +10,24 @@ Built for **Claude Code**, **Cursor**, **Codex**, and **Google Antigravity**, Pr
 
 ## How It Works
 
-Instead of letting agents jump straight into code and fall back to cliché templates, PreSlop intercepts the generation process and compiles a domain-specific design system first.
-
 ```mermaid
-flowchart LR
-    A["User Request"] --> B["1. Intercept & Brief"]
-    B --> C["2. Design System Lock"]
-    C --> D["3. Anti-Slop Build"]
-    D --> E["Studio-Grade Frontend"]
-    
-    style B fill:#1e1e24,stroke:#444,stroke-width:1px,color:#fff
-    style C fill:#1e1e24,stroke:#444,stroke-width:1px,color:#fff
-    style D fill:#1e1e24,stroke:#444,stroke-width:1px,color:#fff
-    style E fill:#14281d,stroke:#2a6a43,stroke-width:1px,color:#fff
+flowchart TD
+    A["User Request"]
+
+    subgraph Pipeline ["PreSlop Pipeline"]
+        direction LR
+        B["1. Creative Brief"] --> C["2. Design System Lock"] --> D["3. Anti-Slop Build"]
+    end
+
+    E["Studio-Grade Frontend Output"]
+
+    A --> Pipeline
+    Pipeline --> E
 ```
 
-1. **Intercept & Brief:** Halts prompt-to-code jumping. Identifies product character, material world, and a single focal moment before any files are created.
-2. **Design System Lock:** Resolves tinted neutral ramps, 4px grid rhythm, nested radii, and restrained typography.
-3. **Anti-Slop Build:** Enforces strict negative constraints against gradients, glows, emojis, and marketing hype, outputting production-ready UI on the first pass.
+1. **Creative Brief:** Resolves product character, material world, and focal moments before any code is written.
+2. **Design System Lock:** Establishes tinted neutral ramps, 4px spatial rhythm, nested radii, and restrained typography.
+3. **Anti-Slop Build:** Enforces strict negative constraints against gradients, glows, emojis, and marketing hype.
 
 ---
 
