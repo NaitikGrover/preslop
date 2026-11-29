@@ -14,15 +14,13 @@ Built for **Claude Code**, **Cursor**, **Codex**, and **Google Antigravity**, Pr
 flowchart TD
     A["User Request"]
 
-    subgraph Pipeline ["PreSlop Pipeline"]
-        direction LR
-        B["1. Creative Brief"] --> C["2. Design System Lock"] --> D["3. Anti-Slop Build"]
-    end
+    A --> B["1. Creative Brief"]
+    A --> C["2. Design System Lock"]
+    A --> D["3. Anti-Slop Build"]
 
-    E["Studio-Grade Frontend Output"]
-
-    A --> Pipeline
-    Pipeline --> E
+    B --> E["Studio-Grade Frontend Output"]
+    C --> E
+    D --> E
 ```
 
 1. **Creative Brief:** Resolves product character, material world, and focal moments before any code is written.
